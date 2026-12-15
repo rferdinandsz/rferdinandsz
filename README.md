@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:8b5cf6&height=210&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Rammon%20Ferdinandsz&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cloud%20Infrastructure%20Architect%20%7C%20Founder&descAlignY=60&descSize=15" width="100%" />
 </p>
 
-<!-- Animated Typing SVG (Sized to prevent clipping) -->
+<!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+scalable+web+apps+%26+server+infrastructure;Founder+%40+NetchX+Hosting+%26+NXLABS+Networks;CS+%26+Software+Engineering+Undergrad+%40+ICBT+%2F+Cardiff+Met;Full-Stack+Web%2C+Linux+DevOps+%26+Game+Server+Ecosystems" alt="Typing SVG" />
@@ -75,7 +75,7 @@ I'm a **Full-Stack Software Engineer**, **Linux Infrastructure Architect**, and 
 ### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rferdinandsz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=rferdinandsz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
 </p>
 
 ---
@@ -93,10 +93,10 @@ I'm a **Full-Stack Software Engineer**, **Linux Infrastructure Architect**, and 
 
 ---
 
-### 📈 Contribution Activity Graph
+### 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rferdinandsz&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://raw.githubusercontent.com/rferdinandsz/rferdinandsz/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation" />
 </p>
 
 <!-- Footer Banner -->
