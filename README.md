@@ -41,10 +41,10 @@ I'm a **Full-Stack Software Engineer**, **Linux Infrastructure Architect**, and 
 
 <p align="center">
   <a href="https://rammonferdinandsz.me" target="_blank"><img src="https://img.shields.io/badge/Website-0d1117?style=for-the-badge&logo=google-chrome&logoColor=38bdf8" /></a>
-  <a href="https://linkedin.com/in/rferdinandsz" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/ferdi24x" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://discord.gg/netchx" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="mailto:hello@rammonferdinandsz.me"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rammonferdinandsz/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/rammonferdinandsz" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://discord.netchx.net/" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="mailto:rammonferdinandsz@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
@@ -53,9 +53,9 @@ I'm a **Full-Stack Software Engineer**, **Linux Infrastructure Architect**, and 
 
 | Project | Role | Stack & Highlights |
 | :--- | :--- | :--- |
-| **[NetchX Hosting](https://netchx.net)** | Founder & Lead Architect | Web, VPS, V2Ray & dedicated game server hosting serving 400+ clients with Pterodactyl/Pelican panels & Paymenter billing. |
+| **[NetchX Solutions](https://netchx.net)** | Founder & Lead Architect | Web, VPS, V2Ray & dedicated game server hosting serving 400+ clients with Pterodactyl/Pelican panels & Paymenter billing. |
 | **[NXLABS Networks](https://nxlab.xyz)** | Founder | Cloud infrastructure R&D, AI-powered Discord automation bots, and self-hosted open-source utilities. |
-| **[Divine Roleplay](https://divinerp.net)** | Founder & Lead Dev | Custom GTA V FiveM roleplay ecosystem, web portal, and bespoke server-side scripts. |
+| **[Divine Roleplay](https://divinerp.net)** | Lead Dev | Custom GTA V FiveM roleplay ecosystem, web portal, and bespoke server-side scripts. |
 | **[Portfolio](https://rammonferdinandsz.me)** | Creator | Personal developer showcase, project archive, and contact hub. |
 
 ---
